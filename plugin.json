@@ -3,5 +3,11 @@
   "displayName": "Cosmic Horizons",
   "description": "Paired Dark and Light cosmic UI themes combining deep-space and daylight-sky Home artwork with atmospheric Chat backdrops.",
   "version": "1.0.0",
+  "author": {
+    "name": "javamercy",
+    "url": "https://github.com/javamercy"
+  },
+  "homepage": "https://github.com/javamercy/antigravity-themes",
+  "repository": "https://github.com/javamercy/antigravity-themes",
   "logo": "assets/logo.webp"
 }

@@ -1,6 +1,12 @@
-# Cosmic Horizons
+<p align="center">
+  <img src="assets/logo.webp" alt="Cosmic Horizons" width="96" height="96" />
+</p>
 
-A theme plugin for **Google Antigravity** with paired Dark and Light cosmic UI presets, combining deep-space and matte daylight-sky Home artwork with calm atmospheric Chat backdrops.
+<h1 align="center">Cosmic Horizons</h1>
+
+<p align="center">
+  Paired Dark and Light cosmic UI themes for <strong>Google Antigravity</strong>, combining deep-space and matte daylight-sky Home artwork with calm atmospheric Chat backdrops.
+</p>
 
 ## Included Themes
 
@@ -18,17 +24,17 @@ Each preset ships with matching **Dark** and **Light** variants under the same l
 Clone the repository and run the installer script:
 
 ```bash
-git clone <repository-url> cosmic-horizons
+git clone https://github.com/javamercy/antigravity-themes.git cosmic-horizons
 cd cosmic-horizons
 python scripts/install.py
 ```
 
 *(Use `python3` or `py` depending on your environment.)*
 
-Alternatively, clone or copy this repository directly into:
+Alternatively, clone directly into Antigravity's plugins directory:
 
-```text
-~/.gemini/config/plugins/cosmic-horizons
+```bash
+git clone https://github.com/javamercy/antigravity-themes.git ~/.gemini/config/plugins/cosmic-horizons
 ```
 
 ### Applying a Theme
