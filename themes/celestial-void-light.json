@@ -1,0 +1,57 @@
+{
+  "id": "celestial-void-light",
+  "label": "Celestial Void",
+  "mode": "light",
+  "seeds": {
+    "background": "#f6f8fb",
+    "foreground": "#0f1726",
+    "primary": "#135cb8",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#114b96",
+    "sidebar": "#edf2f8",
+    "card": "#ffffff",
+    "homeGlow": "#2563eb22",
+    "border": "#135cb824",
+    "cardBorder": "#0f172a18",
+    "link": "#9a6708",
+    "success": "#0d7a6c",
+    "warning": "#9a6708",
+    "error": "#c81e45",
+    "sidebarStrong": "#e1e9f4",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#135cb84a",
+    "cardBorderStrong": "#0f172a32"
+  },
+  "syntax": {
+    "comment": "#596b85",
+    "punctuation": "#4b5d78",
+    "property": "#135cb8",
+    "deleted": "#c81e45",
+    "inserted": "#0d7a6c",
+    "tag": "#135cb8",
+    "constant": "#9a6708",
+    "number": "#0d7a6c",
+    "string": "#8a5a06",
+    "attrName": "#114b96",
+    "builtin": "#1d5fa7",
+    "operator": "#4a5970",
+    "variable": "#0f1726",
+    "attrValue": "#8a5a06",
+    "keyword": "#5b3fd6",
+    "function": "#135cb8",
+    "className": "#1d5fa7",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/celestial-void/light-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/celestial-void/light-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

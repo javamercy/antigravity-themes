@@ -1,0 +1,57 @@
+{
+  "id": "event-horizon-light",
+  "label": "Event Horizon",
+  "mode": "light",
+  "seeds": {
+    "background": "#f9f8f6",
+    "foreground": "#111521",
+    "primary": "#b45606",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#9e4704",
+    "sidebar": "#f2f3f7",
+    "card": "#ffffff",
+    "homeGlow": "#d9770622",
+    "border": "#b4560624",
+    "cardBorder": "#0f172a18",
+    "link": "#1a5cc4",
+    "success": "#0d7a5f",
+    "warning": "#a85d04",
+    "error": "#cf223e",
+    "sidebarStrong": "#e7eaf2",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#b456064a",
+    "cardBorderStrong": "#0f172a32"
+  },
+  "syntax": {
+    "comment": "#606b80",
+    "punctuation": "#525e73",
+    "property": "#1d63b8",
+    "deleted": "#cf223e",
+    "inserted": "#0d7a5f",
+    "tag": "#b45606",
+    "constant": "#b84309",
+    "number": "#c2410c",
+    "string": "#9a4e06",
+    "attrName": "#a85d04",
+    "builtin": "#0d7a5f",
+    "operator": "#4b5563",
+    "variable": "#111521",
+    "attrValue": "#9a4e06",
+    "keyword": "#6d28d9",
+    "function": "#1a5cc4",
+    "className": "#0d7a5f",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/event-horizon/light-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/event-horizon/light-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

@@ -1,0 +1,7 @@
+.DS_Store
+.work/
+incoming/
+THEME_ROADMAP.md
+THEME_PROMPTS.md
+__pycache__/
+*.pyc
