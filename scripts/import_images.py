@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Import source artwork from incoming/ into assets/<theme>/<mode>-<surface>.webp.
 
-Accepts either grouped paths (incoming/<theme>/<mode>-<surface>.<ext>) or flat
-filenames (incoming/<theme>-<mode>-<surface>.<ext>) in PNG, JPEG, or WebP format.
+Accepts either grouped paths (incoming/<theme>/<mode>-<surface>.<ext>), flat
+filenames (incoming/<theme>-<mode>-<surface>.<ext>), or incoming/logo.<ext> in
+PNG, JPEG, or WebP format.
 """
 
 from __future__ import annotations
@@ -21,22 +22,28 @@ FLAT_NAME_RE = re.compile(r"^(?P<theme>.+)-(?P<surface>(?:dark|light)-(?:home|ch
 GROUPED_NAME_RE = re.compile(r"^(?:dark|light)-(?:home|chat|chat-column)$")
 
 
-def resolve_destination(src: Path) -> Path:
-    rel = src.relative_to(INCOMING_DIR)
-    if len(rel.parts) == 1 and src.stem.lower() == "logo":
-        return ASSETS_DIR / "logo.webp"
+def resolve_destination(
+    src: Path,
+    incoming_dir: Path = INCOMING_DIR,
+    assets_dir: Path = ASSETS_DIR,
+) -> Path:
+    rel = src.relative_to(incoming_dir)
+    stem = src.stem.lower()
 
-    if len(rel.parts) == 2 and GROUPED_NAME_RE.match(src.stem):
-        theme_slug = rel.parts[0]
-        return ASSETS_DIR / theme_slug / f"{src.stem}.webp"
+    if len(rel.parts) == 1 and stem == "logo":
+        return assets_dir / "logo.webp"
+
+    if len(rel.parts) == 2 and GROUPED_NAME_RE.match(stem):
+        theme_slug = rel.parts[0].lower()
+        return assets_dir / theme_slug / f"{stem}.webp"
 
     if len(rel.parts) == 1:
-        match = FLAT_NAME_RE.match(src.stem)
+        match = FLAT_NAME_RE.match(stem)
         if match:
-            return ASSETS_DIR / match.group("theme") / f"{match.group('surface')}.webp"
+            return assets_dir / match.group("theme") / f"{match.group('surface')}.webp"
 
     raise ValueError(
-        f"Unrecognized incoming path '{rel}'. Expected 'logo.<ext>', "
+        f"Unrecognized incoming path '{rel.as_posix()}'. Expected 'logo.<ext>', "
         "'<theme>/<mode>-<surface>.<ext>', or '<theme>-<mode>-<surface>.<ext>'."
     )
 
@@ -50,15 +57,7 @@ def convert_to_webp(src: Path, dst: Path, quality: int = 94) -> None:
     cwebp = shutil.which("cwebp")
     if cwebp:
         subprocess.run(
-            [cwebp, "-quiet", "-q", str(quality), "-m", "6", str(src), "-o", str(dst)],
-            check=True,
-        )
-        return
-
-    ffmpeg = shutil.which("ffmpeg")
-    if ffmpeg:
-        subprocess.run(
-            [ffmpeg, "-v", "error", "-y", "-i", str(src), "-quality", str(quality), str(dst)],
+            [cwebp, "-quiet", "-q", str(quality), "-alpha_q", "100", "-m", "6", str(src), "-o", str(dst)],
             check=True,
         )
         return
@@ -72,28 +71,47 @@ def convert_to_webp(src: Path, dst: Path, quality: int = 94) -> None:
     except ImportError:
         pass
 
+    ffmpeg = shutil.which("ffmpeg")
+    if ffmpeg:
+        subprocess.run(
+            [ffmpeg, "-v", "error", "-y", "-i", str(src), "-c:v", "libwebp", "-quality", str(quality), str(dst)],
+            check=True,
+        )
+        return
+
     raise RuntimeError(
-        f"Cannot convert {src.name} to WebP: install cwebp, ffmpeg, or Pillow."
+        f"Cannot convert {src.name} to WebP: install cwebp, Pillow, or ffmpeg."
     )
+
+
+def import_all(
+    incoming_dir: Path = INCOMING_DIR,
+    assets_dir: Path = ASSETS_DIR,
+    quality: int = 94,
+) -> list[tuple[Path, Path]]:
+    incoming_dir.mkdir(parents=True, exist_ok=True)
+    files = sorted(
+        p for p in incoming_dir.rglob("*") if p.is_file() and p.suffix.lower() in SUPPORTED_EXTS
+    )
+    imported: list[tuple[Path, Path]] = []
+    for src in files:
+        dst = resolve_destination(src, incoming_dir=incoming_dir, assets_dir=assets_dir)
+        convert_to_webp(src, dst, quality=quality)
+        imported.append((src, dst))
+    return imported
 
 
 def main() -> int:
-    INCOMING_DIR.mkdir(parents=True, exist_ok=True)
-    files = sorted(
-        p for p in INCOMING_DIR.rglob("*") if p.is_file() and p.suffix.lower() in SUPPORTED_EXTS
-    )
-    if not files:
+    imported = import_all()
+    if not imported:
         print(f"No images found in {INCOMING_DIR}")
         return 0
 
-    for src in files:
-        dst = resolve_destination(src)
-        convert_to_webp(src, dst)
+    for src, dst in imported:
         print(
-            f"Imported {src.relative_to(INCOMING_DIR)} -> "
-            f"{dst.relative_to(REPO_ROOT)} ({dst.stat().st_size / 1024:.1f} KiB)"
+            f"Imported {src.relative_to(INCOMING_DIR).as_posix()} -> "
+            f"{dst.relative_to(REPO_ROOT).as_posix()} ({dst.stat().st_size / 1024:.1f} KiB)"
         )
-
     return 0
 
 
