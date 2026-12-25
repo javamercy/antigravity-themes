@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="460" height="154" viewBox="0 0 460 154">
+  <rect x="0.5" y="0.5" width="459" height="153" rx="12" fill="#070613" stroke="rgba(255,255,255,0.14)" stroke-width="1"/>
+
+  <text x="18" y="27" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif"><tspan fill="#ecebf8" font-size="13" font-weight="600">Singularity</tspan><tspan fill="#7c7ca6" font-size="11" font-weight="500">  ·  Dark</tspan></text>
+
+  <rect x="328" y="12" width="114" height="22" rx="6" fill="#4ce4ff"/>
+  <text x="385" y="26.5" text-anchor="middle" fill="#04121b" font-size="10" font-weight="600" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace">Primary #4ce4ff</text>
+
+  <rect x="18" y="44" width="66" height="28" rx="6" fill="#070613" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <text x="51" y="84" text-anchor="middle" fill="#7c7ca6" font-size="9" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif">BG</text>
+  <text x="51" y="97" text-anchor="middle" fill="#ecebf8" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" opacity="0.92">#070613</text>
+  <rect x="90" y="44" width="66" height="28" rx="6" fill="#0b0a1d" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <text x="123" y="84" text-anchor="middle" fill="#7c7ca6" font-size="9" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif">Sidebar</text>
+  <text x="123" y="97" text-anchor="middle" fill="#ecebf8" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" opacity="0.92">#0b0a1d</text>
+  <rect x="162" y="44" width="66" height="28" rx="6" fill="#13112a" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <text x="195" y="84" text-anchor="middle" fill="#7c7ca6" font-size="9" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif">Card</text>
+  <text x="195" y="97" text-anchor="middle" fill="#ecebf8" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" opacity="0.92">#13112a</text>
+  <rect x="234" y="44" width="66" height="28" rx="6" fill="#ecebf8" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <text x="267" y="84" text-anchor="middle" fill="#7c7ca6" font-size="9" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif">Text</text>
+  <text x="267" y="97" text-anchor="middle" fill="#ecebf8" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" opacity="0.92">#ecebf8</text>
+  <rect x="306" y="44" width="66" height="28" rx="6" fill="#c48bff" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <text x="339" y="84" text-anchor="middle" fill="#7c7ca6" font-size="9" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif">Link</text>
+  <text x="339" y="97" text-anchor="middle" fill="#ecebf8" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" opacity="0.92">#c48bff</text>
+  <rect x="378" y="44" width="66" height="28" rx="6" fill="#8ef0ff" stroke="rgba(255,255,255,0.18)" stroke-width="1"/>
+  <text x="411" y="84" text-anchor="middle" fill="#7c7ca6" font-size="9" font-weight="600" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif">Code</text>
+  <text x="411" y="97" text-anchor="middle" fill="#ecebf8" font-size="9.5" font-family="ui-monospace, SFMono-Regular, Menlo, Consolas, monospace" opacity="0.92">#8ef0ff</text>
+
+  <rect x="18" y="110" width="424" height="30" rx="8" fill="#13112a" stroke="rgba(255,255,255,0.08)" stroke-width="1"/>
+  <rect x="26.0" y="119" width="12" height="12" rx="3.5" fill="#4ade80" stroke="rgba(255,255,255,0.18)" stroke-width="0.75"/>
+  <text x="42.0" y="128.5" fill="#ecebf8" font-size="9.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" opacity="0.88">OK</text>
+  <rect x="78.0" y="119" width="12" height="12" rx="3.5" fill="#fde047" stroke="rgba(255,255,255,0.18)" stroke-width="0.75"/>
+  <text x="94.0" y="128.5" fill="#ecebf8" font-size="9.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" opacity="0.88">Warn</text>
+  <rect x="130.0" y="119" width="12" height="12" rx="3.5" fill="#fb7185" stroke="rgba(255,255,255,0.18)" stroke-width="0.75"/>
+  <text x="146.0" y="128.5" fill="#ecebf8" font-size="9.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" opacity="0.88">Err</text>
+  <rect x="182.0" y="119" width="12" height="12" rx="3.5" fill="#d08cff" stroke="rgba(255,255,255,0.18)" stroke-width="0.75"/>
+  <text x="198.0" y="128.5" fill="#ecebf8" font-size="9.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" opacity="0.88">Kw</text>
+  <rect x="234.0" y="119" width="12" height="12" rx="3.5" fill="#5de6ff" stroke="rgba(255,255,255,0.18)" stroke-width="0.75"/>
+  <text x="250.0" y="128.5" fill="#ecebf8" font-size="9.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" opacity="0.88">Fn</text>
+  <rect x="286.0" y="119" width="12" height="12" rx="3.5" fill="#8ff5c6" stroke="rgba(255,255,255,0.18)" stroke-width="0.75"/>
+  <text x="302.0" y="128.5" fill="#ecebf8" font-size="9.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" opacity="0.88">Str</text>
+  <rect x="338.0" y="119" width="12" height="12" rx="3.5" fill="#f9a8d4" stroke="rgba(255,255,255,0.18)" stroke-width="0.75"/>
+  <text x="354.0" y="128.5" fill="#ecebf8" font-size="9.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" opacity="0.88">Num</text>
+  <rect x="390.0" y="119" width="12" height="12" rx="3.5" fill="#7c7ca6" stroke="rgba(255,255,255,0.18)" stroke-width="0.75"/>
+  <text x="406.0" y="128.5" fill="#ecebf8" font-size="9.5" font-weight="500" font-family="-apple-system, BlinkMacSystemFont, Segoe UI, Inter, sans-serif" opacity="0.88">Cmt</text>
+</svg>
