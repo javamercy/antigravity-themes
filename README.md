@@ -103,6 +103,7 @@ scripts/
   install.py           # Installs the plugin into ~/.gemini/config/plugins/cosmic-horizons
   validate_themes.py   # Validates schema, asset limits, pair balance, and WCAG 2.1 AA contrast
   import_images.py     # Converts PNG/JPEG/WebP artwork from incoming/ into assets/<slug>/
+  generate_palettes.py # Generates SVG color palette cards in docs/palettes/ from themes/*.json
 tests/                 # Unit tests (python -m unittest discover -s tests)
 ```
 
@@ -110,6 +111,7 @@ To replace a wallpaper or add a new theme pair, place 16:9 artwork in `incoming/
 
 ```bash
 python scripts/import_images.py
+python scripts/generate_palettes.py
 python scripts/validate_themes.py
 python scripts/install.py
 ```
