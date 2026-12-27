@@ -1,0 +1,57 @@
+{
+  "id": "magnetosphere-light",
+  "label": "Magnetosphere",
+  "mode": "light",
+  "seeds": {
+    "background": "#f5faf8",
+    "foreground": "#0d1f1a",
+    "primary": "#047857",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#065f46",
+    "sidebar": "#ebf4f1",
+    "card": "#ffffff",
+    "homeGlow": "#0596691e",
+    "border": "#0f766e22",
+    "cardBorder": "#0d1f1a18",
+    "link": "#0369a1",
+    "success": "#047857",
+    "warning": "#a16207",
+    "error": "#be123c",
+    "sidebarStrong": "#dfede8",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#04785748",
+    "cardBorderStrong": "#0d1f1a32"
+  },
+  "syntax": {
+    "comment": "#52726a",
+    "punctuation": "#47655e",
+    "property": "#0f766e",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#047857",
+    "constant": "#a21caf",
+    "number": "#b45309",
+    "string": "#065f46",
+    "attrName": "#0f766e",
+    "builtin": "#0369a1",
+    "operator": "#47655e",
+    "variable": "#0d1f1a",
+    "attrValue": "#065f46",
+    "keyword": "#6d28d9",
+    "function": "#0369a1",
+    "className": "#1d4ed8",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/magnetosphere/light-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/magnetosphere/light-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

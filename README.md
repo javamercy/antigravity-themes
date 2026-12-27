@@ -10,23 +10,17 @@
 
 ## Themes
 
-Four paired **Dark** and **Light** presets sharing a common label across modes, each shipping with custom Home and Chat backdrops, Strong contrast tokens, and syntax highlighting. Expand any theme below to preview its wallpapers and color palettes.
+Five paired **Dark** and **Light** presets sharing a common label across modes, each shipping with custom Home and Chat backdrops, Strong contrast tokens, and syntax highlighting. Expand any theme below to preview its in-app appearance.
 
 <details>
 <summary><strong>Event Horizon</strong></summary>
 
 <br />
 
-| Mode | Home | Chat |
+| Mode | New Conversation | Conversation |
 | :---: | :---: | :---: |
-| **Dark** | ![Event Horizon Dark Home](assets/event-horizon/dark-home.webp) | ![Event Horizon Dark Chat](assets/event-horizon/dark-chat.webp) |
-| **Light** | ![Event Horizon Light Home](assets/event-horizon/light-home.webp) | ![Event Horizon Light Chat](assets/event-horizon/light-chat.webp) |
-
-<p align="center">
-  <img src="docs/palettes/event-horizon-dark.svg" alt="Event Horizon Dark Palette" width="48%" />
-  &nbsp;
-  <img src="docs/palettes/event-horizon-light.svg" alt="Event Horizon Light Palette" width="48%" />
-</p>
+| **Dark** | ![Event Horizon Dark New Conversation](docs/previews/event-horizon/dark-home.webp) | ![Event Horizon Dark Conversation](docs/previews/event-horizon/dark-chat.webp) |
+| **Light** | ![Event Horizon Light New Conversation](docs/previews/event-horizon/light-home.webp) | ![Event Horizon Light Conversation](docs/previews/event-horizon/light-chat.webp) |
 
 </details>
 
@@ -35,16 +29,10 @@ Four paired **Dark** and **Light** presets sharing a common label across modes, 
 
 <br />
 
-| Mode | Home | Chat |
+| Mode | New Conversation | Conversation |
 | :---: | :---: | :---: |
-| **Dark** | ![Singularity Dark Home](assets/singularity/dark-home.webp) | ![Singularity Dark Chat](assets/singularity/dark-chat.webp) |
-| **Light** | ![Singularity Light Home](assets/singularity/light-home.webp) | ![Singularity Light Chat](assets/singularity/light-chat.webp) |
-
-<p align="center">
-  <img src="docs/palettes/singularity-dark.svg" alt="Singularity Dark Palette" width="48%" />
-  &nbsp;
-  <img src="docs/palettes/singularity-light.svg" alt="Singularity Light Palette" width="48%" />
-</p>
+| **Dark** | ![Singularity Dark New Conversation](docs/previews/singularity/dark-home.webp) | ![Singularity Dark Conversation](docs/previews/singularity/dark-chat.webp) |
+| **Light** | ![Singularity Light New Conversation](docs/previews/singularity/light-home.webp) | ![Singularity Light Conversation](docs/previews/singularity/light-chat.webp) |
 
 </details>
 
@@ -53,16 +41,10 @@ Four paired **Dark** and **Light** presets sharing a common label across modes, 
 
 <br />
 
-| Mode | Home | Chat |
+| Mode | New Conversation | Conversation |
 | :---: | :---: | :---: |
-| **Dark** | ![Perihelion Dark Home](assets/perihelion/dark-home.webp) | ![Perihelion Dark Chat](assets/perihelion/dark-chat.webp) |
-| **Light** | ![Perihelion Light Home](assets/perihelion/light-home.webp) | ![Perihelion Light Chat](assets/perihelion/light-chat.webp) |
-
-<p align="center">
-  <img src="docs/palettes/perihelion-dark.svg" alt="Perihelion Dark Palette" width="48%" />
-  &nbsp;
-  <img src="docs/palettes/perihelion-light.svg" alt="Perihelion Light Palette" width="48%" />
-</p>
+| **Dark** | ![Perihelion Dark New Conversation](docs/previews/perihelion/dark-home.webp) | ![Perihelion Dark Conversation](docs/previews/perihelion/dark-chat.webp) |
+| **Light** | ![Perihelion Light New Conversation](docs/previews/perihelion/light-home.webp) | ![Perihelion Light Conversation](docs/previews/perihelion/light-chat.webp) |
 
 </details>
 
@@ -71,16 +53,22 @@ Four paired **Dark** and **Light** presets sharing a common label across modes, 
 
 <br />
 
-| Mode | Home | Chat |
+| Mode | New Conversation | Conversation |
 | :---: | :---: | :---: |
-| **Dark** | ![Celestial Void Dark Home](assets/celestial-void/dark-home.webp) | ![Celestial Void Dark Chat](assets/celestial-void/dark-chat.webp) |
-| **Light** | ![Celestial Void Light Home](assets/celestial-void/light-home.webp) | ![Celestial Void Light Chat](assets/celestial-void/light-chat.webp) |
+| **Dark** | ![Celestial Void Dark New Conversation](docs/previews/celestial-void/dark-home.webp) | ![Celestial Void Dark Conversation](docs/previews/celestial-void/dark-chat.webp) |
+| **Light** | ![Celestial Void Light New Conversation](docs/previews/celestial-void/light-home.webp) | ![Celestial Void Light Conversation](docs/previews/celestial-void/light-chat.webp) |
 
-<p align="center">
-  <img src="docs/palettes/celestial-void-dark.svg" alt="Celestial Void Dark Palette" width="48%" />
-  &nbsp;
-  <img src="docs/palettes/celestial-void-light.svg" alt="Celestial Void Light Palette" width="48%" />
-</p>
+</details>
+
+<details>
+<summary><strong>Magnetosphere</strong></summary>
+
+<br />
+
+| Mode | New Conversation | Conversation |
+| :---: | :---: | :---: |
+| **Dark** | ![Magnetosphere Dark New Conversation](docs/previews/magnetosphere/dark-home.webp) | ![Magnetosphere Dark Conversation](docs/previews/magnetosphere/dark-chat.webp) |
+| **Light** | ![Magnetosphere Light New Conversation](docs/previews/magnetosphere/light-home.webp) | ![Magnetosphere Light Conversation](docs/previews/magnetosphere/light-chat.webp) |
 
 </details>
 
@@ -118,21 +106,23 @@ python scripts/install.py --select
 ## Structure & Scripts
 
 ```text
-plugin.json          # Plugin manifest
-themes/              # Theme presets (<slug>-dark.json, <slug>-light.json)
-assets/              # Plugin logo and per-theme wallpapers (assets/<slug>/)
-docs/palettes/       # Rendered SVG color palette cards for the README showcase
+plugin.json            # Plugin manifest
+themes/                # Theme presets (<slug>-dark.json, <slug>-light.json)
+assets/                # Plugin logo and per-theme wallpapers (assets/<slug>/)
+docs/                  # README preview screenshots (previews/) and SVG palette cards (palettes/)
 scripts/
-  install.py         # Installs the plugin into ~/.gemini/config/plugins/cosmic-horizons
-  validate_themes.py # Validates schema, asset limits, pair balance, and WCAG 2.1 AA contrast
-  import_images.py   # Converts PNG/JPEG/WebP artwork from incoming/ into assets/<slug>/
-tests/               # Unit tests (python -m unittest discover -s tests)
+  install.py           # Installs the plugin into ~/.gemini/config/plugins/cosmic-horizons
+  validate_themes.py   # Validates schema, asset limits, pair balance, and WCAG 2.1 AA contrast
+  import_images.py     # Converts PNG/JPEG/WebP artwork from incoming/ into assets/<slug>/
+  generate_palettes.py # Generates SVG color palette cards in docs/palettes/ from themes/*.json
+tests/                 # Unit tests (python -m unittest discover -s tests)
 ```
 
 To replace a wallpaper or add a new theme pair, place 16:9 artwork in `incoming/<slug>/<mode>-<surface>.<ext>` and run:
 
 ```bash
 python scripts/import_images.py
+python scripts/generate_palettes.py
 python scripts/validate_themes.py
 python scripts/install.py
 ```
