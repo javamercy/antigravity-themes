@@ -10,7 +10,7 @@
 
 ## Themes
 
-Four paired **Dark** and **Light** presets sharing a common label across modes, each shipping with custom Home and Chat backdrops, Strong contrast tokens, and syntax highlighting. Expand any theme below to preview its in-app appearance.
+Five paired **Dark** and **Light** presets sharing a common label across modes, each shipping with custom Home and Chat backdrops, Strong contrast tokens, and syntax highlighting. Expand any theme below to preview its in-app appearance.
 
 <details>
 <summary><strong>Event Horizon</strong></summary>
@@ -60,6 +60,17 @@ Four paired **Dark** and **Light** presets sharing a common label across modes, 
 
 </details>
 
+<details>
+<summary><strong>Magnetosphere</strong></summary>
+
+<br />
+
+| Mode | New Conversation | Conversation |
+| :---: | :---: | :---: |
+| **Dark** | ![Magnetosphere Dark New Conversation](docs/previews/magnetosphere/dark-home.webp) | ![Magnetosphere Dark Conversation](docs/previews/magnetosphere/dark-chat.webp) |
+| **Light** | ![Magnetosphere Light New Conversation](docs/previews/magnetosphere/light-home.webp) | ![Magnetosphere Light Conversation](docs/previews/magnetosphere/light-chat.webp) |
+
+</details>
 
 ## Installation
 
