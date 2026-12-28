@@ -1,0 +1,57 @@
+{
+  "id": "quasar-light",
+  "label": "Quasar",
+  "mode": "light",
+  "seeds": {
+    "background": "#faf7fc",
+    "foreground": "#191024",
+    "primary": "#a21caf",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#86198f",
+    "sidebar": "#f2ecf7",
+    "card": "#ffffff",
+    "homeGlow": "#a21caf1c",
+    "border": "#a21caf24",
+    "cardBorder": "#19102418",
+    "link": "#6d28d9",
+    "success": "#047857",
+    "warning": "#a16207",
+    "error": "#be123c",
+    "sidebarStrong": "#e7def0",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#a21caf48",
+    "cardBorderStrong": "#19102432"
+  },
+  "syntax": {
+    "comment": "#6d5c82",
+    "punctuation": "#5e4e73",
+    "property": "#a21caf",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#a21caf",
+    "constant": "#be185d",
+    "number": "#b45309",
+    "string": "#047857",
+    "attrName": "#86198f",
+    "builtin": "#0369a1",
+    "operator": "#5e4e73",
+    "variable": "#191024",
+    "attrValue": "#047857",
+    "keyword": "#6d28d9",
+    "function": "#7e22ce",
+    "className": "#0369a1",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/quasar/light-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/quasar/light-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}

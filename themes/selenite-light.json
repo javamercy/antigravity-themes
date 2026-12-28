@@ -1,0 +1,57 @@
+{
+  "id": "selenite-light",
+  "label": "Selenite",
+  "mode": "light",
+  "seeds": {
+    "background": "#f7f8fa",
+    "foreground": "#111318",
+    "primary": "#334155",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#1e293b",
+    "sidebar": "#eef0f4",
+    "card": "#ffffff",
+    "homeGlow": "#4755691c",
+    "border": "#33415522",
+    "cardBorder": "#11131818",
+    "link": "#475569",
+    "success": "#047857",
+    "warning": "#a16207",
+    "error": "#be123c",
+    "sidebarStrong": "#e2e6ed",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#33415548",
+    "cardBorderStrong": "#11131832"
+  },
+  "syntax": {
+    "comment": "#5b6a80",
+    "punctuation": "#526075",
+    "property": "#334155",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#1e293b",
+    "constant": "#4338ca",
+    "number": "#92400e",
+    "string": "#0f766e",
+    "attrName": "#334155",
+    "builtin": "#0369a1",
+    "operator": "#526075",
+    "variable": "#111318",
+    "attrValue": "#0f766e",
+    "keyword": "#3730a3",
+    "function": "#0369a1",
+    "className": "#1e293b",
+    "regex": "#9f1239"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/selenite/light-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/selenite/light-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
