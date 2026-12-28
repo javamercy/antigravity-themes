@@ -1,0 +1,57 @@
+{
+  "id": "solar-corona-light",
+  "label": "Solar Corona",
+  "mode": "light",
+  "seeds": {
+    "background": "#faf9f5",
+    "foreground": "#1a1811",
+    "primary": "#9a6700",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#855400",
+    "sidebar": "#f2f0e8",
+    "card": "#ffffff",
+    "homeGlow": "#c9972e1e",
+    "border": "#9a670024",
+    "cardBorder": "#1a181118",
+    "link": "#1d5fa7",
+    "success": "#047857",
+    "warning": "#9a5b0c",
+    "error": "#be123c",
+    "sidebarStrong": "#e8e4d8",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#9a670048",
+    "cardBorderStrong": "#1a181132"
+  },
+  "syntax": {
+    "comment": "#6b6659",
+    "punctuation": "#5c574b",
+    "property": "#855400",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#9a6700",
+    "constant": "#a21caf",
+    "number": "#b45309",
+    "string": "#047857",
+    "attrName": "#855400",
+    "builtin": "#0f766e",
+    "operator": "#5c574b",
+    "variable": "#1a1811",
+    "attrValue": "#047857",
+    "keyword": "#6d28d9",
+    "function": "#1d5fa7",
+    "className": "#0369a1",
+    "regex": "#be123c"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/solar-corona/light-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/solar-corona/light-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
