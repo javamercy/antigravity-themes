@@ -1,0 +1,57 @@
+{
+  "id": "selenite-dark",
+  "label": "Selenite",
+  "mode": "dark",
+  "seeds": {
+    "background": "#090a0d",
+    "foreground": "#eef0f4",
+    "primary": "#cbd5e1",
+    "primaryForeground": "#090b10",
+    "codeForeground": "#e2e8f0",
+    "sidebar": "#0e1015",
+    "card": "#161922",
+    "homeGlow": "#cbd5e120",
+    "border": "#94a3b82e",
+    "cardBorder": "#cbd5e11e",
+    "link": "#94a3b8",
+    "success": "#86efac",
+    "warning": "#fde68a",
+    "error": "#fca5a5",
+    "sidebarStrong": "#0b0d12",
+    "cardStrong": "#1e222e",
+    "borderStrong": "#cbd5e148",
+    "cardBorderStrong": "#cbd5e138"
+  },
+  "syntax": {
+    "comment": "#8590a3",
+    "punctuation": "#94a3b8",
+    "property": "#cbd5e1",
+    "deleted": "#fca5a5",
+    "inserted": "#86efac",
+    "tag": "#e2e8f0",
+    "constant": "#c7d2fe",
+    "number": "#fde68a",
+    "string": "#a7f3d0",
+    "attrName": "#cbd5e1",
+    "builtin": "#bae6fd",
+    "operator": "#94a3b8",
+    "variable": "#eef0f4",
+    "attrValue": "#a7f3d0",
+    "keyword": "#c7d2fe",
+    "function": "#bae6fd",
+    "className": "#e2e8f0",
+    "regex": "#fca5a5"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/selenite/dark-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/selenite/dark-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
