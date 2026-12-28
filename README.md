@@ -10,7 +10,7 @@
 
 ## Themes
 
-Five paired **Dark** and **Light** presets sharing a common label across modes, each shipping with custom Home and Chat backdrops, Strong contrast tokens, and syntax highlighting. Expand any theme below to preview its in-app appearance.
+Ten paired **Dark** and **Light** presets sharing a common label across modes, each shipping with custom Home and Chat backdrops, Strong contrast tokens, and syntax highlighting. Expand any theme below to preview its in-app appearance.
 
 <details>
 <summary><strong>Event Horizon</strong></summary>
@@ -69,6 +69,66 @@ Five paired **Dark** and **Light** presets sharing a common label across modes, 
 | :---: | :---: | :---: |
 | **Dark** | ![Magnetosphere Dark New Conversation](docs/previews/magnetosphere/dark-home.webp) | ![Magnetosphere Dark Conversation](docs/previews/magnetosphere/dark-chat.webp) |
 | **Light** | ![Magnetosphere Light New Conversation](docs/previews/magnetosphere/light-home.webp) | ![Magnetosphere Light Conversation](docs/previews/magnetosphere/light-chat.webp) |
+
+</details>
+
+<details>
+<summary><strong>Red Giant</strong></summary>
+
+<br />
+
+| Mode | New Conversation | Conversation |
+| :---: | :---: | :---: |
+| **Dark** | ![Red Giant Dark New Conversation](docs/previews/red-giant/dark-home.webp) | ![Red Giant Dark Conversation](docs/previews/red-giant/dark-chat.webp) |
+| **Light** | ![Red Giant Light New Conversation](docs/previews/red-giant/light-home.webp) | ![Red Giant Light Conversation](docs/previews/red-giant/light-chat.webp) |
+
+</details>
+
+<details>
+<summary><strong>Solar Corona</strong></summary>
+
+<br />
+
+| Mode | New Conversation | Conversation |
+| :---: | :---: | :---: |
+| **Dark** | ![Solar Corona Dark New Conversation](docs/previews/solar-corona/dark-home.webp) | ![Solar Corona Dark Conversation](docs/previews/solar-corona/dark-chat.webp) |
+| **Light** | ![Solar Corona Light New Conversation](docs/previews/solar-corona/light-home.webp) | ![Solar Corona Light Conversation](docs/previews/solar-corona/light-chat.webp) |
+
+</details>
+
+<details>
+<summary><strong>Selenite</strong></summary>
+
+<br />
+
+| Mode | New Conversation | Conversation |
+| :---: | :---: | :---: |
+| **Dark** | ![Selenite Dark New Conversation](docs/previews/selenite/dark-home.webp) | ![Selenite Dark Conversation](docs/previews/selenite/dark-chat.webp) |
+| **Light** | ![Selenite Light New Conversation](docs/previews/selenite/light-home.webp) | ![Selenite Light Conversation](docs/previews/selenite/light-chat.webp) |
+
+</details>
+
+<details>
+<summary><strong>Quasar</strong></summary>
+
+<br />
+
+| Mode | New Conversation | Conversation |
+| :---: | :---: | :---: |
+| **Dark** | ![Quasar Dark New Conversation](docs/previews/quasar/dark-home.webp) | ![Quasar Dark Conversation](docs/previews/quasar/dark-chat.webp) |
+| **Light** | ![Quasar Light New Conversation](docs/previews/quasar/light-home.webp) | ![Quasar Light Conversation](docs/previews/quasar/light-chat.webp) |
+
+</details>
+
+<details>
+<summary><strong>Cryosphere</strong></summary>
+
+<br />
+
+| Mode | New Conversation | Conversation |
+| :---: | :---: | :---: |
+| **Dark** | ![Cryosphere Dark New Conversation](docs/previews/cryosphere/dark-home.webp) | ![Cryosphere Dark Conversation](docs/previews/cryosphere/dark-chat.webp) |
+| **Light** | ![Cryosphere Light New Conversation](docs/previews/cryosphere/light-home.webp) | ![Cryosphere Light Conversation](docs/previews/cryosphere/light-chat.webp) |
 
 </details>
 
