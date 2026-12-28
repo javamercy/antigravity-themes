@@ -1,0 +1,57 @@
+{
+  "id": "red-giant-light",
+  "label": "Red Giant",
+  "mode": "light",
+  "seeds": {
+    "background": "#fbf7f8",
+    "foreground": "#200e13",
+    "primary": "#be123c",
+    "primaryForeground": "#ffffff",
+    "codeForeground": "#9f1239",
+    "sidebar": "#f4ecef",
+    "card": "#ffffff",
+    "homeGlow": "#be123c1c",
+    "border": "#be123c24",
+    "cardBorder": "#200e1318",
+    "link": "#9a5b0c",
+    "success": "#047857",
+    "warning": "#a16207",
+    "error": "#be123c",
+    "sidebarStrong": "#ebe0e4",
+    "cardStrong": "#ffffff",
+    "borderStrong": "#be123c48",
+    "cardBorderStrong": "#200e1332"
+  },
+  "syntax": {
+    "comment": "#755961",
+    "punctuation": "#664d54",
+    "property": "#be123c",
+    "deleted": "#be123c",
+    "inserted": "#047857",
+    "tag": "#be123c",
+    "constant": "#9a3412",
+    "number": "#b45309",
+    "string": "#9a5b0c",
+    "attrName": "#9f1239",
+    "builtin": "#0f766e",
+    "operator": "#664d54",
+    "variable": "#200e13",
+    "attrValue": "#9a5b0c",
+    "keyword": "#7e22ce",
+    "function": "#b91c1c",
+    "className": "#0369a1",
+    "regex": "#a21caf"
+  },
+  "wallpapers": {
+    "home": {
+      "src": "assets/red-giant/light-home.webp",
+      "rendering": "auto",
+      "opacity": 1
+    },
+    "chat": {
+      "src": "assets/red-giant/light-chat.webp",
+      "rendering": "auto",
+      "opacity": 1
+    }
+  }
+}
